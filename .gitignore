@@ -1,0 +1,24 @@
+venv/
+env/
+ENV/
+.venv
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Archivos de salida del ETL
+dw_output/
+*.csv
+
+# Excepciones: Permitir el dataset fuente
+!synthetic_fraud_dataset.csv
+
+# Documentación de Claude Code
+CLAUDE.md
